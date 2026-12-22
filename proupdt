@@ -1,12 +1,15 @@
-    <latestVersion>2.156</latestVersion>
-    <latestVersionCode>271</latestVersionCode>
+    <latestVersion>2.158_1</latestVersion>
+    <latestVersionCode>279</latestVersionCode>
     <url>https://play.google.com/store/apps/details?id=com.loaderpro.player</url>
   <releaseNotes>
-What's New V2.156
-(1) Removed old volume booster code, added a new one based on the players. You can set the volume also from the video/audio preferences (handy for tv boxes)
-(2) More low brightness control, instead raising from level 1 to 10 will raise one by one.
-(3) Fix a bug when changing player from the settings (tvstyle).
-(4) Fix a bug when changing channels from the player (m3us).
-(5) Added Kurdish sorani language.
-(6) Other changes and improvements.
+What's New V2.158_1
+(1) Fix a bug in m3u-classic style with next and previous channel button.
+(2) Added search for groups.
+(3) Better search fuction, support "greeklish" and more.
+(4) Changes to playliost manager UI.
+(5) Change to tvstyle menu-type 3&amp;4.
+(6) Better epg support.
+(7) Added List of EPG sources to choose as EPG when adding the Playlist
+(8) Updated internal player 2 (vlc)
+(9) Other changes and improvements
     </releaseNotes>
